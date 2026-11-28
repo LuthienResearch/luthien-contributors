@@ -1,6 +1,6 @@
 # Luthien contributors
 
-Public tooling for people who contribute to [Luthien](https://luthien.cc): today, a Slack agent for the Seattle AI Safety workspace that answers questions, and takes actions.
+Public tooling for people who contribute to [Luthien](https://luthienresearch.org): today, a Slack agent for the Seattle AI Safety workspace that answers questions, and takes actions.
 
 ## Public code, private context
 
@@ -18,7 +18,7 @@ Luthien has three access levels. Each one has a Slack channel, and GitHub and Go
 | **Core** | Close collaborators and trusted voices. Deeper discussion on direction and decisions; join in as much or as little as your time allows. | #luthien-core (private) | luthien-org (private) | core@ |
 | **Contributors** | Open to anyone working on Luthien or interested in getting involved. Updates, questions, and ways to help. | [#luthien-contributors](https://seattleaisafety.slack.com/archives/C0APTJLNWN6) (public channel in the Seattle AI Safety Slack) | [luthien-proxy](https://github.com/LuthienResearch/luthien-proxy), this repo (both public; write access on invite) | Shared with the contributors@luthienresearch.org Google Group (join via step 5 below) |
 
-Contributors-level material is effectively public: anyone with the link can read it, and invited people can write. [luthien.cc](https://luthien.cc) is public too.
+Contributors-level material is effectively public: anyone with the link can read it, and invited people can write. [luthienresearch.org](https://luthienresearch.org) is public too.
 
 Leads and core currently share luthien-org on GitHub; it will be split so that each level gets only its own repo access.
 
@@ -27,7 +27,7 @@ Leads and core currently share luthien-org on GitHub; it will be split so that e
 1. Join [#luthien-contributors](https://seattleaisafety.slack.com/archives/C0APTJLNWN6) in the Seattle AI Safety Slack.
 2. Read the [Luthien Project Briefs](https://docs.google.com/document/d/1RYgVMUhNh_3Wpkapg-8WHlj1hJdbxa1aGzlCpRHyWoc/edit) and pick one that fits your skills and time.
 3. Post in #luthien-contributors which brief you picked, your top uncertainty, and anything blocking you.
-4. For code, start with [luthien-proxy](https://github.com/LuthienResearch/luthien-proxy). Ask in the channel for write access.
+4. For code, ask in the channel which repo your brief's work lives in, and for write access.
 5. To get contributor-call invites and access to recordings, ask to join contributors@luthienresearch.org: send Scott a Slack DM with your name, a link where we can learn about you (LinkedIn, GitHub or website), the brief you're considering, and the email address to add.
 
 ### Two teams
