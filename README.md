@@ -20,15 +20,12 @@ Luthien has three access levels. Each one has a Slack channel, and GitHub and Go
 
 Contributors-level material is effectively public: anyone with the link can read it, and invited people can write. [luthienresearch.org](https://luthienresearch.org) is public too.
 
-Leads and core currently share luthien-org on GitHub; it will be split so that each level gets only its own repo access.
-
 ### Getting involved
 
 1. Join [#luthien-contributors](https://seattleaisafety.slack.com/archives/C0APTJLNWN6) in the Seattle AI Safety Slack.
 2. Read the [Luthien Project Briefs](https://docs.google.com/document/d/1RYgVMUhNh_3Wpkapg-8WHlj1hJdbxa1aGzlCpRHyWoc/edit) and pick one that fits your skills and time.
 3. Post in #luthien-contributors which brief you picked, your top uncertainty, and anything blocking you.
-4. For code, ask in the channel which repo your brief's work lives in, and for write access.
-5. To get contributor-call invites and access to recordings, ask to join contributors@luthienresearch.org: send Scott a Slack DM with your name, a link where we can learn about you (LinkedIn, GitHub or website), the brief you're considering, and the email address to add.
+4. To get contributor-call invites and access to recordings, ask to join contributors@luthienresearch.org: send Scott a Slack DM with your name, a link where we can learn about you (LinkedIn, GitHub or website), the brief you're considering, and the email address to add.
 
 ### Two teams
 
