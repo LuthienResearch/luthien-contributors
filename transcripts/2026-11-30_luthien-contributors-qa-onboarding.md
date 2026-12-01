@@ -24,6 +24,7 @@
 |---|---|---|---|
 | 00:00:05 | "noteaker" (Gemini) | notetaker | context |
 | 00:01:21 | "Far Labs" (Gemini) (twice) | FAR Labs | FAR.AI's coworking space in Berkeley |
+| 00:01:21 | "Hail" (Gemini) | Hale | Plaud and local Whisper both heard "Hale"; likely [Hale Guyer](https://www.far.ai/author/hale-guyer), FAR.AI's Community Programs Manager, who supports FAR.Labs members and visiting guests (not confirmed with Allister) |
 | 00:01:21 | "constellation" (Gemini) | Constellation | Constellation, the Berkeley AI safety center |
 | 00:02:26 | "Alistair" (Gemini) | Allister | Allister Lundberg's Meet account name |
 | 00:03:42 | "Ana" (Gemini) | Enisa | Enisa Ismaili confirmed her name (2026-11-30) |
@@ -94,7 +95,6 @@
 
 | Time | Passage | Best reading | Why unsure |
 |---|---|---|---|
-| 00:01:21 | "I'm talking to Hail about going every Wednesday" | Hale | Plaud and local Whisper both heard "Hale"; the person is not identified |
 | 00:13:27 | "third party developers or auditors" | unknown | three readings: "auditors" (Gemini), "operators" (Plaud), "monitors" (local Whisper) |
 | 00:35:43 | "E 2028. I went" | unknown | Gemini gives it to Scott; Plaud heard "Eight, three, twenty-eight" from another voice; local Whisper heard "E328" inside Paul's sentence |
 | 00:40:44 | "meeting two days ago, uh, November 29th" | likely the Oct 29 call, whose transcript is in this repo | all three transcriptions heard "November 29th"; no call was recorded on that date |
@@ -109,7 +109,7 @@
 
 **Scott Wofford:** so yeah. Um, I'm Scott. I live in Seattle. The weather is terrible right now, but enjoyed uh a good week off last week. Um since my seven-year-old daughter, well, she turned seven on Tuesday and um was out of school and so we spent some time as a family um around here in Washington State. um and very excited to like um restart this uh series of calls so that I can meet more folks that are uh keen about um working on and contributing to AI safety uh via Luthien. So um with that we'll just kind of go down the list here and if someone's not on the call we just skip them. Uh so Allister
 
-**Allister Lundberg:** Hey folks. Um, know a bunch of you. Um, yeah, I'm Allister. I live in the Bay Area. Um, so I've been to the FAR Labs [was: Far Labs] and the uh Constellation [was: constellation]. Uh, I was just at the FAR Labs [was: Far Labs] last Wednesday. I'm going again this Wednesday. And then I'm talking to Hail about going every Wednesday going forwards.
+**Allister Lundberg:** Hey folks. Um, know a bunch of you. Um, yeah, I'm Allister. I live in the Bay Area. Um, so I've been to the FAR Labs [was: Far Labs] and the uh Constellation [was: constellation]. Uh, I was just at the FAR Labs [was: Far Labs] last Wednesday. I'm going again this Wednesday. And then I'm talking to Hale [was: Hail] about going every Wednesday going forwards.
 
 ### 00:02:26
 
