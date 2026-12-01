@@ -8,3 +8,4 @@ Most meetings can be public. We keep a meeting private when it contains material
 |---|---|---|---|---|
 | Fri, Oct 23, 2026 | Luthien contributor onboarding + Q&A | Private (has redacted passages) | Private | [Transcript](../transcripts/2026-10-23_luthien-contributor-onboarding-qa.md) |
 | Thu, Oct 29, 2026 | Luthien contributor onboarding + Q&A | [Recording](https://drive.google.com/file/d/1vK5ydpB6ogsoTL97hQldTMXFjcuEa5he/view) | [Notes by Gemini](https://docs.google.com/document/d/1p5tjEQXoOcxDKm2Z-1lQt4wgaQvok1JUe27yjBjw-ag/edit) | [Transcript](../transcripts/2026-10-29_luthien-contributor-onboarding-qa.md) |
+| Mon, Nov 30, 2026 | Luthien contributors Q&A + onboarding | [Recording](https://drive.google.com/file/d/1l9trQ-nq80VthcBKeAUPGTiazHgwyw8M/view) | [Notes by Gemini](https://docs.google.com/document/d/11cp_IgrfvNyh34k_yeZHbsDTOSxD2SrvpuniIMw4Sn0/edit) | [Transcript](../transcripts/2026-11-30_luthien-contributors-qa-onboarding.md) |
