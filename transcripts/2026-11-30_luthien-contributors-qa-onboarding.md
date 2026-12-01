@@ -96,8 +96,7 @@
 | Time | Passage | Best reading | Why unsure |
 |---|---|---|---|
 | 00:13:27 | "third party developers or auditors" | auditors | three readings: "auditors" (Gemini), "operators" (Plaud), "monitors" (local Whisper). He is describing who deploys his open-weight, open-source monitors ([Gleipnir](https://jazhyc.github.io/gleipnir-monitor/)), and his agenda question on this call names "auditors (or users more generally)" as the monitor users |
-| 00:35:43 | "E 2028. I went" | unknown | Gemini gives it to Scott; Plaud heard "Eight, three, twenty-eight" from another voice; local Whisper heard "E328" inside Paul's sentence |
-| 00:40:44 | "meeting two days ago, uh, November 29th" | likely the Oct 29 call, whose transcript is in this repo | all three transcriptions heard "November 29th"; no call was recorded on that date |
+| 00:35:43 | "E 2028. I went" (Gemini, as Scott) | one or two unintelligible words in Paul's sentence | five transcriptions, five readings: "E 2028. I went" (Gemini), "Eight, three, twenty-eight" (Plaud), and "E328", "it", "that nobody" (three local Whisper runs); all Whisper runs keep it inside Paul's sentence, so the Scott turn was removed and the gap annotated |
 
 ## Transcript
 
@@ -431,7 +430,7 @@
 
 **Paul Chelarescu:** I witness the whole mess can I can it be realigned I I I don't know if it's it very likely is really work that intersects with
 
-**Scott Wofford:** E 2028. I went
+*[Gemini shows "E 2028. I went" here as Scott. In the audio it is one or two unintelligible words inside Paul's sentence, not Scott speaking. Paul's written agenda entry makes the same point: slowdowns "that are uncertain whether they are for safety reasons or are just artefacts of attention".]*
 
 **Paul Chelarescu:** like guard rails or work with intersection text of just context rot or limits of attention. But I want to get to the bottom of this because um like I have a pretty sophisticated setup and I've done most of the things and it's not
 
@@ -517,7 +516,7 @@
 
 ### 00:40:44
 
-**Ivan Lewis:** Um, and I've seen like the I think it was what meeting two days ago, uh, November 29th. Um, this is already pretty well structured. Uh, so I'm just kind of curious, you know, how how have we, you know, gotten to this level organization? Um, how has, you know, what are the lessons learned in that process? Um, other questions along those lines, uh, what infrastructure is in place currently? Like does do we just use Google Meets? Um,
+**Ivan Lewis:** Um, and I've seen like the I think it was what meeting two days ago, uh, November 29th. *[He said "November 29th" (all three transcriptions agree), but no contributors call happened that day; he means the Oct 29 call, the latest transcript in this repo before this one.]* Um, this is already pretty well structured. Uh, so I'm just kind of curious, you know, how how have we, you know, gotten to this level organization? Um, how has, you know, what are the lessons learned in that process? Um, other questions along those lines, uh, what infrastructure is in place currently? Like does do we just use Google Meets? Um,
 
 **Scott Wofford:** Yeah.
 
