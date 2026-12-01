@@ -37,7 +37,7 @@ Mon, Nov 30, 2026 | Attendees: Scott Wofford, Allister Lundberg, Matt Broerman, 
 ### Key Takeaways
 
 1. **Contributors shared their projects and availability, and Scott asked new contributors to join a project or start their own.**\
-&emsp;a. Projects: Matt on harness red-teaming (project 11); Vainateya on project 15, while also building Orbit, an open-source toolkit for multi-agent evals; Sarthak on project 4; Luke on [asexec](https://github.com/lwhitestone/asexec) ("As Executed"), "a cryptographic verification tool for verifying AI claims and evals", plus covert harms (project 10) with Allister; Jeremias on open-weight monitors, to "make monitoring as cheap and efficient as possible while matching the Pareto frontier".\
+&emsp;a. Projects: Matt on harness red-teaming (project 11); Vainateya on project 15, while also building Orbit, an open-source toolkit for multi-agent evals; Sarthak on project 4; Luke on [asexec](https://github.com/lwhitestone/asexec) ("As Executed"), "a cryptographic verification tool for verifying AI claims and evals", plus covert harms (project 10) with Allister; Jeremias on open-weight, open-source monitors ([Gleipnir](https://jazhyc.github.io/gleipnir-monitor/)), to "make monitoring as cheap and efficient as possible while matching the Pareto frontier".\
 &emsp;b. Availability: Paul is "utterly squeezed right now" and expects the second half of December to be "much easier"; Sarthak: "December I'm hoping to put in more time"; Jeremias moves to Berkeley early next year to start MATS.\
 &emsp;c. Carly and Deneille are still looking for a first project. Scott's ask: "skim through all these project briefs and decide whether you prefer to contribute to an existing project or write your own".
 
