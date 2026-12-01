@@ -84,7 +84,7 @@ Mon, Nov 30, 2026 | Attendees: Scott Wofford, Allister Lundberg, Matt Broerman, 
 ### Action Items
 
 1. Invite attendees who list a GitHub profile in the agenda doc to luthien-contributors, and to private repos where relevant, if they do not have write access yet (Owner: Scott, ETA: TBD). Scott: "a link to your GitHub profile is really helpful because then I will be able to invite you" (00:05:55). As of Dec 1, Ivan and Renata had no GitHub link in the agenda doc.
-2. Add Paul to Vainateya's project 15 (Owner: Scott, ETA: TBD). Scott: "I'll add you to Vinnie's project" (00:17:41).
-3. Set up a meeting with Jackson on simulating a human working with or without AI on evidence in a GitHub repo, the project 2 80/20 (Owner: Scott, ETA: TBD). Scott: "I will write myself a note that to set up a meeting on this" (00:38:31).
+2. Add Paul to Vainateya's project 15 (Owner: Scott, ETA: TBD). Scott: "I'll add you to Vinnie's project" (00:17:41). DONE Nov 30, 2026: Scott added Paul to the project 15 Slack channel.
+3. Set up a meeting with Jackson on simulating a human working with or without AI on evidence in a GitHub repo, the project 2 80/20 (Owner: Scott, ETA: TBD). Scott: "I will write myself a note that to set up a meeting on this" (00:38:31). DONE Dec 1, 2026: covered in the discussion topics for the Dec 2 Luthien/Minerval meeting with Jackson.
 4. Record a 10 to 15 minute video walkthrough of the multi-agent setup, anonymized and generalized, and share it with contributors (Owner: Paul, ETA: TBD). Paul: "I can certainly do that" (00:16:39). Paul expects more time in the second half of December.
 5. Set up the offline chat with Carly about project 5 (Owner: Allister, ETA: TBD). Allister: "I can chat more if you want to offline"; Carly: "Yeah, that'd be great" (00:27:06).
