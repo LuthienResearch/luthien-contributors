@@ -8,11 +8,12 @@
 
 | Capture | Supplied | Coverage | Authoritative for |
 |---|---|---|---|
-| [Gemini Transcript tab](https://docs.google.com/document/d/11cp_IgrfvNyh34k_yeZHbsDTOSxD2SrvpuniIMw4Sn0/edit?tab=t.vmbb8ha1y6yy) | words, speaker names (Meet accounts) | 00:00:05 to 00:58:01 | everything; the only capture |
+| [Gemini Transcript tab](https://docs.google.com/document/d/11cp_IgrfvNyh34k_yeZHbsDTOSxD2SrvpuniIMw4Sn0/edit?tab=t.vmbb8ha1y6yy) | words, speaker names (Meet accounts) | 00:00:05 to 00:58:01 | wording, names, section timestamps |
+| Plaud recording (Scott's device) | words | full call | tie-break on disputed words |
 
-**Speaker map:** Speaker names come from each person's Google Meet account; Matthew Broerman, Daniel Alexander and Carlene Gundy are shown as Matt, Dan and Carly, the names they gave on the call, and the lowercase account name "sarthak siddha" is capitalized. No Plaud or other capture was used, so Gemini's speaker labels were not cross-checked.
+**Speaker map:** Speaker names come from each person's Google Meet account; Matthew Broerman, Daniel Alexander and Carlene Gundy are shown as Matt, Dan and Carly, the names they gave on the call, and the lowercase account name "sarthak siddha" is capitalized. Plaud names only Scott's voice and put several other people under shared speaker numbers, so its speaker labels were not used; each person's self-introduction matches their Gemini label.
 
-**Merge notes:** built 2026-11-30 by Claude from the capture above. Enisa Ismaili confirmed the spelling of her name; not otherwise reviewed by a participant. Gemini's markdown escapes were removed (except the censored "s\*\*\*" at 00:41:45), and lowercase "sarthak" and "anthropic" were capitalized without notes. Gemini reports that transcription ended after 00:58:01; the last speech is in the section starting 00:45:02, so the length above is the conversation, not the recording. Each turn is listed under the Gemini timestamp of its section.
+**Merge notes:** built 2026-11-30 by Claude from the Gemini capture; Plaud merged in on 2026-12-01, which settled the garbled passages now listed under Errors fixed with Plaud as evidence. Enisa Ismaili confirmed the spelling of her name; not otherwise reviewed by a participant. Gemini's markdown escapes were removed (except the censored "s\*\*\*" at 00:41:45), and lowercase "sarthak" and "anthropic" were capitalized without notes. Gemini reports that transcription ended after 00:58:01; the last speech is in the section starting 00:45:02, so the length above is the conversation, not the recording. Each turn is listed under the Gemini timestamp of its section; the call starts about 30 minutes 31 seconds into the Plaud recording.
 
 ## Transcription fixes
 
@@ -29,46 +30,58 @@
 | 00:03:42 | "Vinatha" (Gemini) | Vainateya | Vainateya Rangaraju's Meet account name |
 | 00:04:47 | "multi- aent" (Gemini) (twice) | multi-agent | context |
 | 00:04:47 | "Luthian" (Gemini) | Luthien | org name |
+| 00:04:47 | "multi evals" (Gemini) | multi-agent evals | Plaud heard "multi-agent evals"; Orbit is his multi-agent toolkit |
 | 00:04:47 | "cybercber security" (Gemini) | cybersecurity | context |
 | 00:04:47 | "burn" (Gemini) | Bern | Swiss capital; she adds "close to Zurich" |
 | 00:05:55 | "Luthian" (Gemini) | Luthien | org name; the repo is luthien-contributors |
 | 00:05:55 | "Codeex" (Gemini) | Codex | OpenAI Codex, named with Claude |
 | 00:07:05 | "Denil" (Gemini) | Deneille | Deneille Guiseppi's Meet account name; she had just said it |
+| 00:07:05 | "EIPC's" (Gemini) | AI safety space | Plaud heard "within like AI safety space" |
 | 00:08:19 | "meter" (Gemini) | METR | the evaluation org |
 | 00:08:19 | "Luthian" (Gemini) | Luthien | org name |
 | 00:09:25 | "Tik Tok" (Gemini) | TikTok | app name |
+| 00:11:27 | "good beer" (Gemini) | good to be here | Plaud heard "good to hear"; context |
 | 00:11:27 | "eminable" (Gemini) | Minerval | Jackson's platform; his email domain is minerval.ai |
 | 00:11:27 | "mural.ai" (Gemini) | minerval.ai | Jackson's email domain |
 | 00:11:27 | "Manurval" (Gemini) | Minerval | Jackson's platform; his email domain is minerval.ai |
 | 00:12:36 | "Luian" (Gemini) | Luthien | org name |
 | 00:12:36 | "Jeremiah's" (Gemini) | Jeremias | Jeremias Ferrao's Meet account name; he speaks next |
-| 00:12:36 | "Tonigan" (Gemini) | Groningen | city in the Netherlands |
+| 00:12:36 | "Tonigan" (Gemini) | Groningen | his entry in the Project Briefs doc: "based in Groningen, Netherlands" (Plaud heard "London") |
 | 00:12:36 | "maths" (Gemini) | MATS | MATS research program, which runs in Berkeley |
 | 00:12:36 | "perto" (Gemini) | Pareto | Pareto frontier |
 | 00:13:27 | "blue dots" (Gemini) | BlueDot | BlueDot Impact courses |
 | 00:13:27 | "Alistister" (Gemini) | Allister | Allister Lundberg's Meet account name |
+| 00:13:27 | "as executed as exec" (Gemini) | As Executed, asexec | project 13 brief title "As Executed"; his repo is github.com/lwhitestone/asexec |
 | 00:15:26 | "Lucian" (Gemini) | Luthien | org name |
 | 00:15:26 | "EG" (Gemini) | EAG | EAG New York |
 | 00:15:26 | "Entropic" (Gemini) | Anthropic | context |
 | 00:16:39 | "multi- aent" (Gemini) | multi-agent | context |
 | 00:17:41 | "Vinite's" (Gemini) | Vinnie's | Vainateya goes by Vinnie (00:03:42) |
 | 00:17:41 | "Ranatada" (Gemini) | Renata | Renata Millet speaks next |
+| 00:18:48 | "at a New York" (Gemini) | at EAG New York | Plaud heard "at EAG New York" |
 | 00:19:56 | "Luian" (Gemini) | Luthien | org name |
 | 00:24:44 | "Margolus" (Gemini) | Margolis | Michael Margolis (GV), author of Learn More Faster |
 | 00:24:44 | "Ina" (Gemini) | Enisa | Enisa Ismaili confirmed her name (2026-11-30); Gemini notes name her as lead |
 | 00:25:58 | "Alistar" (Gemini) | Allister | Allister Lundberg's Meet account name |
 | 00:27:06 | "cloud code" (Gemini) | Claude Code | context |
 | 00:28:12 | "inspect" (Gemini) | Inspect | UK AISI's Inspect framework and its agent bridge |
+| 00:28:12 | "interfer" (Gemini) | infrastructure | Plaud heard "network inter infrastructure" |
 | 00:29:26 | "Alistair" (Gemini) | Allister | Allister Lundberg's Meet account name |
 | 00:29:26 | "Far AI" (Gemini) | FAR AI | the org FAR.AI |
+| 00:29:26 | "3M" (Gemini) | 3 p.m. | Plaud heard "3 p. m." |
 | 00:30:25 | "Fairot Labs" (Gemini) | FAR Labs | the lab space he visits on Wednesdays (00:01:21) |
+| 00:30:25 | "Mater" (Gemini) | METR | Plaud heard "Meter", as Gemini did for METR at 00:08:19 |
+| 00:35:43 | "this uh disclosed" (Gemini) | just uh disclosed | Plaud heard "just disclosed" |
+| 00:36:57 | "the theme contributors" (Gemini) | the Luthien contributors | Plaud heard "Latvian contributors"; the channel is #luthien-contributors |
 | 00:38:31 | "8020" (Gemini) | 80/20 | context |
 | 00:38:31 | "Ana" (Gemini) | Enisa | Enisa Ismaili confirmed her name (2026-11-30); Gemini notes list Jackson and Enisa for project 9 |
+| 00:39:36 | "I've peding you" (Gemini) | I've pinged you | Plaud heard "I pinged you" |
 | 00:39:36 | "Mary's" (Gemini) | marries | he described "marrying like transcripts and like video" at 00:09:25 |
 | 00:40:44 | "right access" (Gemini) | write access | context |
 | 00:41:45 | "the miracle man month" (Gemini) | The Mythical Man-Month | Fred Brooks's book; its surgical-team model |
 | 00:43:05 | "Collad" (Gemini) | Claude | context |
 | 00:43:57 | "mineral" (Gemini) | Minerval | Jackson's platform; his email domain is minerval.ai |
+| 00:43:57 | "If on the" (Gemini) | It's on the | Plaud heard "It's on the" |
 | 00:43:57 | "Luine" (Gemini) | Luthien | org name |
 | 00:45:02 | "Alistair" (Gemini) | Allister | Allister Lundberg's Meet account name |
 | 00:45:02 | "Manurval" (Gemini) | Minerval | Jackson's platform; his email domain is minerval.ai |
@@ -77,21 +90,13 @@
 
 | Time | Passage | Best reading | Why unsure |
 |---|---|---|---|
-| 00:01:21 | "I'm talking to Hail about going every Wednesday" | as heard | name not identified |
-| 00:04:47 | "toolkit for multi evals called Orbit" | multi-agent evals | Orbit is his multi-agent toolkit; Gemini may have dropped a word |
-| 00:04:47 | "contribute to an act project" | an active project | garbled; only capture |
-| 00:07:05 | "within like EIPC's" | unknown | garbled; only capture |
-| 00:10:34 | "another channel uh with with Ivanorg" | unknown | garbled; only capture |
-| 00:11:27 | "thanks for the invite and uh good beer" | "good to be here" | garbled; only capture |
-| 00:13:27 | "as executed as exec for short" | as heard | project name spelling not verified |
-| 00:18:48 | "I met Scott uh last month I think at a New York" | at EAG New York | Paul met Scott at EAG New York (00:15:26); not verified |
-| 00:28:12 | "in network uh, uh, interfer" | unknown | garbled; only capture |
-| 00:29:26 | "I set it up for 3M" | possibly 3 p.m. | garbled; only capture |
-| 00:30:25 | "find specific people uh at Mater" | possibly METR | not verified |
-| 00:35:43 | "E 2028. I went" | unknown | crosstalk with Paul |
-| 00:36:57 | "make a Slack thread in the theme contributors" | in the contributors channel | garbled; only capture |
-| 00:39:36 | "I I I've peding you" | "I've pinged you" | garbled; only capture |
-| 00:40:44 | "meeting two days ago, uh, November 29th" | likely the Oct 29 call, whose transcript is in this repo | date as heard does not match a recorded call |
+| 00:01:21 | "I'm talking to Hail about going every Wednesday" | as heard | name not identified; Plaud heard "Hale" |
+| 00:04:47 | "contribute to an act project" | an active project | Gemini heard "act", Plaud heard "app" |
+| 00:07:05 | Scott: "Ivan" (just before "I'm gonna go ahead and assume that that's that's me") | Evan | Plaud heard "Evan", which fits Ivan's reply "in case there's another Evan"; captures disagree |
+| 00:10:34 | "another channel uh with with Ivanorg" | unknown | Plaud heard "Ivan Sord"; neither is clear |
+| 00:13:27 | "third party developers or auditors" | as heard | Plaud heard "operators"; captures disagree |
+| 00:35:43 | "E 2028. I went" | unknown | stray speech over Paul; Plaud heard "Eight, three, twenty-eight" from another voice |
+| 00:40:44 | "meeting two days ago, uh, November 29th" | likely the Oct 29 call, whose transcript is in this repo | both captures heard "November 29th"; no call was recorded on that date |
 
 ## Transcript
 
@@ -135,7 +140,7 @@
 
 **Scott Wofford:** Awesome.
 
-**Vainateya Rangaraju:** uh toolkit for multi evals called Orbit. Um, and I'm happy to see uh how uh these things can confluence in the next coming up weeks.
+**Vainateya Rangaraju:** uh toolkit for multi-agent evals [was: multi evals] called Orbit. Um, and I'm happy to see uh how uh these things can confluence in the next coming up weeks.
 
 **Scott Wofford:** I think Carly's next.
 
@@ -175,7 +180,7 @@
 
 **Scott Wofford:** you're fantastic.
 
-**Deneille Guiseppi:** Um, that's great to It's always good to ask. Um, I'm Deneille. I'm a software engineer. Um, I've been within like EIPC's for a little over a year. Um, and I've been busy this past month, so I really want to get in, get wet my feet, and start contributing.
+**Deneille Guiseppi:** Um, that's great to It's always good to ask. Um, I'm Deneille. I'm a software engineer. Um, I've been within like AI safety space [was: EIPC's] for a little over a year. Um, and I've been busy this past month, so I really want to get in, get wet my feet, and start contributing.
 
 **Scott Wofford:** Awesome.
 
@@ -233,7 +238,7 @@
 
 ### 00:11:27
 
-**Ivan Lewis:** So, thanks for the invite and uh good beer.
+**Ivan Lewis:** So, thanks for the invite and uh good to be here [was: good beer].
 
 **Scott Wofford:** Jackson.
 
@@ -279,7 +284,7 @@
 
 **Scott Wofford:** Welcome, Luke.
 
-**Luke Whitestone:** Hey everyone, I'm Luke. Um, I'm a software engineer at Microsoft and uh I came at uh the AI safety area through BlueDot [was: blue dots]. I took a course there and kind of discovered this group through that. Um, it's been awesome meeting some folks through here. It's been really cool. Uh, I've been working on a project called as executed as exec for short. Um, it's a a cryptographic verification tool for verifying um AI claims and evals. Uh, and uh, I've seen some overlap here. have gotten connected with Allister [was: Alistister] at all about like the covert harms project and and working a little bit on that. So excited to like keep pushing that uh forward. And uh yeah, last week was nice. I got to spend some time with uh my family, my kids, my uh 5-year-old daughter. She's like just getting the hang of like card games, so I played some card games with her.
+**Luke Whitestone:** Hey everyone, I'm Luke. Um, I'm a software engineer at Microsoft and uh I came at uh the AI safety area through BlueDot [was: blue dots]. I took a course there and kind of discovered this group through that. Um, it's been awesome meeting some folks through here. It's been really cool. Uh, I've been working on a project called As Executed, asexec [was: as executed as exec] for short. Um, it's a a cryptographic verification tool for verifying um AI claims and evals. Uh, and uh, I've seen some overlap here. have gotten connected with Allister [was: Alistister] at all about like the covert harms project and and working a little bit on that. So excited to like keep pushing that uh forward. And uh yeah, last week was nice. I got to spend some time with uh my family, my kids, my uh 5-year-old daughter. She's like just getting the hang of like card games, so I played some card games with her.
 
 ### 00:14:28
 
@@ -321,7 +326,7 @@
 
 **Scott Wofford:** Sorry, I think
 
-**Sarthak Siddha:** Yeah. Hi everyone. Uh this is Sarthak. I work in cyber security primarily. It's been two to three years. I met Scott uh last month I think at a New York and uh I've been working on the project number four. It's threat modeling for lab auditors and um I am trying to put more time but I think work has been a little tough uh this month but December I'm hoping to put in more uh time towards that. Other than that uh I'm based in London and anyone who else working in cyber or AI safety happy to chat in time.
+**Sarthak Siddha:** Yeah. Hi everyone. Uh this is Sarthak. I work in cyber security primarily. It's been two to three years. I met Scott uh last month I think at EAG New York [was: at a New York] and uh I've been working on the project number four. It's threat modeling for lab auditors and um I am trying to put more time but I think work has been a little tough uh this month but December I'm hoping to put in more uh time towards that. Other than that uh I'm based in London and anyone who else working in cyber or AI safety happy to chat in time.
 
 ### 00:19:56
 
@@ -365,13 +370,13 @@
 
 **Scott Wofford:** Um this this project is intended to be very like short-term scrappy like uh landscape analysis of what's out there. Um this project isn't active yet because um I haven't had time to pursue it, but if this were something that you were excited about, happy to to hop on a call. Um harness v2 Matt, does this proxy still need development work or more testing? Mostly testing.
 
-**Matt Broerman:** Yeah. Um, and I've added a comment there. Um, but for those who don't have the doc open, um, basically it's a it's a proxy is a a flexible term here. Um, it's not like your traditional proxy as you might understand in network uh, uh, interfer. Uh, but it's it's a filtering mechanism that sort of stands between the agent harness and the uh, uh, model calls and it's like doing some some logic there. Uh, and it is very sketchily built uh uh and it uses the Inspect [was: inspect] agent bridge um currently. Um um and I'm looking to yeah improve that and start testing with it. So if you're excited to uh get working on that in the next uh I don't know uh six weeks or maybe even two weeks uh that would be great.
+**Matt Broerman:** Yeah. Um, and I've added a comment there. Um, but for those who don't have the doc open, um, basically it's a it's a proxy is a a flexible term here. Um, it's not like your traditional proxy as you might understand in network uh, uh, infrastructure [was: interfer]. Uh, but it's it's a filtering mechanism that sort of stands between the agent harness and the uh, uh, model calls and it's like doing some some logic there. Uh, and it is very sketchily built uh uh and it uses the Inspect [was: inspect] agent bridge um currently. Um um and I'm looking to yeah improve that and start testing with it. So if you're excited to uh get working on that in the next uh I don't know uh six weeks or maybe even two weeks uh that would be great.
 
 ### 00:29:26
 
 **Scott Wofford:** Luke, uh, question for Allister [was: Alistair] about FAR AI [was: Far AI] auditor feedback.
 
-**Allister Lundberg:** uh Luke um I set up a meeting for us to talk in more detail, but so I'll answer very quickly, but I think I set it up for 3M for us to go as a team into this.
+**Allister Lundberg:** uh Luke um I set up a meeting for us to talk in more detail, but so I'll answer very quickly, but I think I set it up for 3 p.m. [was: 3M] for us to go as a team into this.
 
 **Luke Whitestone:** Okay.
 
@@ -387,7 +392,7 @@
 
 **Luke Whitestone:** Okay.
 
-**Allister Lundberg:** at Mater.
+**Allister Lundberg:** at METR [was: Mater].
 
 **Luke Whitestone:** Got it. Oh, that's cool. All right. Thanks,
 
@@ -433,13 +438,13 @@
 
 **Paul Chelarescu:** working.
 
-**Scott Wofford:** Thanks for speaking to that. Um I think this would deserve like its own Slack thread. Um there's a lot to dive into here, but in particular um Redwood just had a whole podcast on this like what OpenAI this uh disclosed about their monitoring setup. Um and I would love to like play around with a um like a poor man's version of this. Um and there's lots of other stuff here. So maybe if you want to post like a few kind of like a bit of a tweet storm in the contributor Slack and just be like, "Oh, this bit about monitors, this bit about like PR review or or or something, this is like a really fruitful uh thing." And then we can like kind of take it from there.
+**Scott Wofford:** Thanks for speaking to that. Um I think this would deserve like its own Slack thread. Um there's a lot to dive into here, but in particular um Redwood just had a whole podcast on this like what OpenAI just uh disclosed [was: this uh disclosed] about their monitoring setup. Um and I would love to like play around with a um like a poor man's version of this. Um and there's lots of other stuff here. So maybe if you want to post like a few kind of like a bit of a tweet storm in the contributor Slack and just be like, "Oh, this bit about monitors, this bit about like PR review or or or something, this is like a really fruitful uh thing." And then we can like kind of take it from there.
 
 ### 00:36:57
 
 **Scott Wofford:** How's that sound?
 
-**Paul Chelarescu:** Yeah, I can do that. I'll uh make a Slack thread in the theme contributors or in general. I'll find the best place to put this and give more about my setup.
+**Paul Chelarescu:** Yeah, I can do that. I'll uh make a Slack thread in the Luthien contributors [was: the theme contributors] or in general. I'll find the best place to put this and give more about my setup.
 
 **Scott Wofford:** Sounds great. Awesome. And then, yeah, Luke has something cool there, Jackson. Um, simulation of the setup. I mean, that actually seems related to what Paul was just saying.
 
@@ -477,7 +482,7 @@
 
 **Jackson W. Hurley:** didn't really make anything.
 
-**Scott Wofford:** Um, Jackson, then why? Oh, but you're in Seattle. Okay, I I I've peding you.
+**Scott Wofford:** Um, Jackson, then why? Oh, but you're in Seattle. Okay, I I I've pinged you [was: I've peding you].
 
 **Jackson W. Hurley:** Yeah.
 
@@ -551,7 +556,7 @@
 
 **Scott Wofford:** Awesome.
 
-**Allister Lundberg:** If on the Luthien [was: Luine] contributors channel.
+**Allister Lundberg:** It's on the [was: If on the] Luthien [was: Luine] contributors channel.
 
 ### 00:45:02
 
