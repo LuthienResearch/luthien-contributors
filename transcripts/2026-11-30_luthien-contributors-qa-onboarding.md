@@ -10,10 +10,11 @@
 |---|---|---|---|
 | [Gemini Transcript tab](https://docs.google.com/document/d/11cp_IgrfvNyh34k_yeZHbsDTOSxD2SrvpuniIMw4Sn0/edit?tab=t.vmbb8ha1y6yy) | words, speaker names (Meet accounts) | 00:00:05 to 00:58:01 | wording, names, section timestamps |
 | Plaud recording (Scott's device) | words | full call | tie-break on disputed words |
+| Local Whisper re-transcription of the Plaud audio | words | seven short stretches where Gemini and Plaud disagreed or both were garbled | tie-break on those stretches |
 
 **Speaker map:** Speaker names come from each person's Google Meet account; Matthew Broerman, Daniel Alexander and Carlene Gundy are shown as Matt, Dan and Carly, the names they gave on the call, and the lowercase account name "sarthak siddha" is capitalized. Plaud names only Scott's voice and put several other people under shared speaker numbers, so its speaker labels were not used; each person's self-introduction matches their Gemini label.
 
-**Merge notes:** built 2026-11-30 by Claude from the Gemini capture; Plaud merged in on 2026-12-01, which settled the garbled passages now listed under Errors fixed with Plaud as evidence. Enisa Ismaili confirmed the spelling of her name; not otherwise reviewed by a participant. Gemini's markdown escapes were removed (except the censored "s\*\*\*" at 00:41:45), and lowercase "sarthak" and "anthropic" were capitalized without notes. Gemini reports that transcription ended after 00:58:01; the last speech is in the section starting 00:45:02, so the length above is the conversation, not the recording. Each turn is listed under the Gemini timestamp of its section; the call starts about 30 minutes 31 seconds into the Plaud recording.
+**Merge notes:** built 2026-11-30 by Claude from the Gemini capture; Plaud merged in on 2026-12-01, which settled the garbled passages now listed under Errors fixed with Plaud as evidence. The seven passages still unsure after that were re-transcribed on 2026-12-01 with local Whisper (medium model, run without name hints); three were settled. Enisa Ismaili confirmed the spelling of her name; not otherwise reviewed by a participant. Gemini's markdown escapes were removed (except the censored "s\*\*\*" at 00:41:45), and lowercase "sarthak" and "anthropic" were capitalized without notes. Gemini reports that transcription ended after 00:58:01; the last speech is in the section starting 00:45:02, so the length above is the conversation, not the recording. Each turn is listed under the Gemini timestamp of its section; the call starts about 30 minutes 31 seconds into the Plaud recording.
 
 ## Transcription fixes
 
@@ -32,14 +33,17 @@
 | 00:04:47 | "Luthian" (Gemini) | Luthien | org name |
 | 00:04:47 | "multi evals" (Gemini) | multi-agent evals | Plaud heard "multi-agent evals"; Orbit is his multi-agent toolkit |
 | 00:04:47 | "cybercber security" (Gemini) | cybersecurity | context |
+| 00:04:47 | "an act project" (Gemini) | an app project | Plaud and local Whisper both heard "an app project" |
 | 00:04:47 | "burn" (Gemini) | Bern | Swiss capital; she adds "close to Zurich" |
 | 00:05:55 | "Luthian" (Gemini) | Luthien | org name; the repo is luthien-contributors |
 | 00:05:55 | "Codeex" (Gemini) | Codex | OpenAI Codex, named with Claude |
+| 00:07:05 | "Ivan" (Gemini), Scott calling the next intro | Evan | Plaud and local Whisper both heard "Evan"; Ivan replies "in case there's another Evan" |
 | 00:07:05 | "Denil" (Gemini) | Deneille | Deneille Guiseppi's Meet account name; she had just said it |
 | 00:07:05 | "EIPC's" (Gemini) | AI safety space | Plaud heard "within like AI safety space" |
 | 00:08:19 | "meter" (Gemini) | METR | the evaluation org |
 | 00:08:19 | "Luthian" (Gemini) | Luthien | org name |
 | 00:09:25 | "Tik Tok" (Gemini) | TikTok | app name |
+| 00:10:34 | "Ivanorg" (Gemini) | Ivan's org | local Whisper heard "Ivan's org" (Plaud: "Ivan Sord") |
 | 00:11:27 | "good beer" (Gemini) | good to be here | Plaud heard "good to hear"; context |
 | 00:11:27 | "eminable" (Gemini) | Minerval | Jackson's platform; his email domain is minerval.ai |
 | 00:11:27 | "mural.ai" (Gemini) | minerval.ai | Jackson's email domain |
@@ -90,13 +94,10 @@
 
 | Time | Passage | Best reading | Why unsure |
 |---|---|---|---|
-| 00:01:21 | "I'm talking to Hail about going every Wednesday" | as heard | name not identified; Plaud heard "Hale" |
-| 00:04:47 | "contribute to an act project" | an active project | Gemini heard "act", Plaud heard "app" |
-| 00:07:05 | Scott: "Ivan" (just before "I'm gonna go ahead and assume that that's that's me") | Evan | Plaud heard "Evan", which fits Ivan's reply "in case there's another Evan"; captures disagree |
-| 00:10:34 | "another channel uh with with Ivanorg" | unknown | Plaud heard "Ivan Sord"; neither is clear |
-| 00:13:27 | "third party developers or auditors" | as heard | Plaud heard "operators"; captures disagree |
-| 00:35:43 | "E 2028. I went" | unknown | stray speech over Paul; Plaud heard "Eight, three, twenty-eight" from another voice |
-| 00:40:44 | "meeting two days ago, uh, November 29th" | likely the Oct 29 call, whose transcript is in this repo | both captures heard "November 29th"; no call was recorded on that date |
+| 00:01:21 | "I'm talking to Hail about going every Wednesday" | Hale | Plaud and local Whisper both heard "Hale"; the person is not identified |
+| 00:13:27 | "third party developers or auditors" | unknown | three readings: "auditors" (Gemini), "operators" (Plaud), "monitors" (local Whisper) |
+| 00:35:43 | "E 2028. I went" | unknown | Gemini gives it to Scott; Plaud heard "Eight, three, twenty-eight" from another voice; local Whisper heard "E328" inside Paul's sentence |
+| 00:40:44 | "meeting two days ago, uh, November 29th" | likely the Oct 29 call, whose transcript is in this repo | all three transcriptions heard "November 29th"; no call was recorded on that date |
 
 ## Transcript
 
@@ -144,7 +145,7 @@
 
 **Scott Wofford:** I think Carly's next.
 
-**Carly Gundy:** Oh, cool. Hi. Uh, I'm Carly. I'm new to Luthien, uh, new contributor. Um, also relatively new to AI safety as well. So, um, but I have worked as, um, a DevOps engineer, um, cybersecurity [was: cybercber security] for the last 10 years. Um so I have yeah range of experience also in data analytics originally or data science. Um and yeah uh but looking to contribute to an act project um and yeah I live in Bern [was: burn] in Switzerland uh close to Zurich
+**Carly Gundy:** Oh, cool. Hi. Uh, I'm Carly. I'm new to Luthien, uh, new contributor. Um, also relatively new to AI safety as well. So, um, but I have worked as, um, a DevOps engineer, um, cybersecurity [was: cybercber security] for the last 10 years. Um so I have yeah range of experience also in data analytics originally or data science. Um and yeah uh but looking to contribute to an app project [was: an act project] um and yeah I live in Bern [was: burn] in Switzerland uh close to Zurich
 
 **Scott Wofford:** Amazing.
 
@@ -186,7 +187,7 @@
 
 **Deneille Guiseppi:** So, I will definitely reach out. Um, yeah, but I'm just excited to start working and excited to contribute wherever I can.
 
-**Scott Wofford:** Ivan
+**Scott Wofford:** Evan [was: Ivan]
 
 **Ivan Lewis:** I'm gonna go ahead and assume that that's that's me. I go by Ivan,
 
@@ -228,7 +229,7 @@
 
 **Ivan Lewis:** So that might have some carryover. I was looking at the uh the transcripts from last time and I kind of you know can already see some some uh work to do here. So, that's my intro. Love snowboarding as well. And, uh, I think I might even see Scott in Seattle to go go do something in Whistler. So, um, I'll be in Seattle in January and February. And happy to meet more of you guys. Cool.
 
-**Scott Wofford:** And um if you like me care about like efficient meetings, there's a channel called less painful meetings. There may be another channel uh with with Ivanorg, but that's generally the the space we can always do make meetings more efficient. So I I care about this a lot.
+**Scott Wofford:** And um if you like me care about like efficient meetings, there's a channel called less painful meetings. There may be another channel uh with with Ivan's org [was: Ivanorg], but that's generally the the space we can always do make meetings more efficient. So I I care about this a lot.
 
 **Ivan Lewis:** Yeah. One more thing to chime in there.
 
