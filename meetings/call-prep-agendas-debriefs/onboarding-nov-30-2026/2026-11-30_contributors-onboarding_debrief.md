@@ -26,7 +26,7 @@ Onboard the new contributors on the call (Carly Gundy, Jeremias Ferrao and Ivan 
 
 ## Sources
 
-**Transcript:** [2026-11-30_luthien-contributors-qa-onboarding.md](../../../../transcripts/2026-11-30_luthien-contributors-qa-onboarding.md), merged from the Gemini transcript. The recording starts at 9:59am PT; the last timestamped section starts at 00:45:02 and holds the closing remarks (Gemini's capture runs on to 00:58:01).\
+**Transcript:** [2026-11-30_luthien-contributors-qa-onboarding.md](../../../transcripts/2026-11-30_luthien-contributors-qa-onboarding.md), merged from the Gemini transcript. The recording starts at 9:59am PT; the last timestamped section starts at 00:45:02 and holds the closing remarks (Gemini's capture runs on to 00:58:01).\
 **Topics doc:** [Luthien Project Briefs, "mtg agendas" tab, Mon Nov 30 section](https://docs.google.com/document/d/1RYgVMUhNh_3Wpkapg-8WHlj1hJdbxa1aGzlCpRHyWoc/edit?tab=t.f4fjtd4boxkr)\
 **Recording:** [Recording](https://drive.google.com/file/d/1l9trQ-nq80VthcBKeAUPGTiazHgwyw8M/view)  ·  **Notes by Gemini:** [Notes by Gemini](https://docs.google.com/document/d/11cp_IgrfvNyh34k_yeZHbsDTOSxD2SrvpuniIMw4Sn0/edit)
 
