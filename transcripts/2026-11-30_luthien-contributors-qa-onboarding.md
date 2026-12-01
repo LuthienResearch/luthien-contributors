@@ -95,7 +95,7 @@
 
 | Time | Passage | Best reading | Why unsure |
 |---|---|---|---|
-| 00:13:27 | "third party developers or auditors" | unknown | three readings: "auditors" (Gemini), "operators" (Plaud), "monitors" (local Whisper) |
+| 00:13:27 | "third party developers or auditors" | auditors | three readings: "auditors" (Gemini), "operators" (Plaud), "monitors" (local Whisper). He is describing who deploys his open-weight, open-source monitors ([Gleipnir](https://jazhyc.github.io/gleipnir-monitor/)), and his agenda question on this call names "auditors (or users more generally)" as the monitor users |
 | 00:35:43 | "E 2028. I went" | unknown | Gemini gives it to Scott; Plaud heard "Eight, three, twenty-eight" from another voice; local Whisper heard "E328" inside Paul's sentence |
 | 00:40:44 | "meeting two days ago, uh, November 29th" | likely the Oct 29 call, whose transcript is in this repo | all three transcriptions heard "November 29th"; no call was recorded on that date |
 
