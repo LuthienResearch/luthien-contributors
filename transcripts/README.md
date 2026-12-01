@@ -8,6 +8,7 @@ The recordings and Notes by Gemini docs for the same meetings are indexed in [`m
 |---|---|---|
 | Fri, Oct 23, 2026 | Luthien contributor onboarding + Q&A (redacted) | [2026-10-23_luthien-contributor-onboarding-qa.md](2026-10-23_luthien-contributor-onboarding-qa.md) |
 | Thu, Oct 29, 2026 | Luthien contributor onboarding + Q&A | [2026-10-29_luthien-contributor-onboarding-qa.md](2026-10-29_luthien-contributor-onboarding-qa.md) |
+| Mon, Nov 30, 2026 | Luthien contributors Q&A + onboarding | [2026-11-30_luthien-contributors-qa-onboarding.md](2026-11-30_luthien-contributors-qa-onboarding.md) |
 
 ## File name
 
