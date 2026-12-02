@@ -50,7 +50,7 @@ Mon, Nov 30, 2026 | Attendees: Scott Wofford, Allister Lundberg, Matt Broerman, 
 3. **Paul reports that his multi-agent setup repeatedly loses his intent, and he agreed to share the setup with the team.**\
 &emsp;a. "even when I do set up agents with specific roles and I set them specific memory stores they end up ignoring their memory stores when they talk to each other"; he is unsure whether the cause is "the limitations of attention or if it's just context rot".\
 &emsp;b. He wants to build "a just transparent neutral eval tool for anybody to use", without firm promises while he is busy.\
-&emsp;c. He agreed to a 10 to 15 minute video walkthrough, "as long as it's anonymized and generalized" (action 4), and to a Slack thread broken out by topic.\
+&emsp;c. He agreed to a 10 to 15 minute video walkthrough, "as long as it's anonymized and generalized" (action 5), and to a Slack thread broken out by topic.\
 &emsp;d. Scott linked it to Redwood's podcast on OpenAI's disclosed monitoring setup and wants to try "a poor man's version of this". Luke added related links under Paul's row in the agenda doc.
 
 4. **Scott answered last call's auditor-feedback question with two strategies, with Enisa leading the second.**\
@@ -79,12 +79,12 @@ Mon, Nov 30, 2026 | Attendees: Scott Wofford, Allister Lundberg, Matt Broerman, 
 &emsp;a. "I meet someone tomorrow who wants to contribute but I don't want to repeat myself I would like it easier for that person to just dive right in and get to work."\
 &emsp;b. The model comes from Scott's meeting facilitation at Amazon and the surgical team in The Mythical Man-Month; for exploratory work, "transparency and sharing context is useful because all of us have different context."\
 &emsp;c. Ivan's platform pairs meeting transcripts and video with speaker attribution. He sees parallels in roles, permissions and redaction, and asked people to post meeting pain points in the less painful meetings channel: "Those are kind of use cases and almost requirements".\
-&emsp;d. Everyone on the call should have write access to luthien-contributors; Scott asked for GitHub profile links in the agenda doc so he can send invites (action 1).
+&emsp;d. Everyone on the call should have write access to luthien-contributors; Scott asked for GitHub profile links in the agenda doc so he can send invites (action 2).
 
 ### Action Items
 
-1. Invite attendees who list a GitHub profile in the agenda doc to luthien-contributors, and to private repos where relevant, if they do not have write access yet (Owner: Scott, ETA: TBD). Scott: "a link to your GitHub profile is really helpful because then I will be able to invite you" (00:05:55). DONE Dec 1, 2026: invites sent to Carly, Jeremias, Renata, Jackson and Ivan; every other attendee already had write access or a pending invite.
-2. Add Paul to Vainateya's project 15 (Owner: Scott, ETA: TBD). Scott: "I'll add you to Vinnie's project" (00:17:41). DONE Nov 30, 2026: Scott added Paul to the project 15 Slack channel.
-3. Set up a meeting with Jackson on simulating a human working with or without AI on evidence in a GitHub repo, the project 2 80/20 (Owner: Scott, ETA: TBD). Scott: "I will write myself a note that to set up a meeting on this" (00:38:31). DONE Dec 1, 2026: covered in the discussion topics for the Dec 2 Luthien/Minerval meeting with Jackson.
-4. Record a 10 to 15 minute video walkthrough of the multi-agent setup, anonymized and generalized, and share it with contributors (Owner: Paul, ETA: TBD). Paul: "I can certainly do that" (00:16:39). Paul expects more time in the second half of December.
-5. Set up the offline chat with Carly about project 5 (Owner: Allister, ETA: TBD). Allister: "I can chat more if you want to offline"; Carly: "Yeah, that'd be great" (00:27:06).
+1. **DONE 2026-11-30:** Add Paul to Vainateya's project 15 (Owner: Scott). Scott: "I'll add you to Vinnie's project" (00:17:41). [Added to the project 15 Slack channel](https://seattleaisafety.slack.com/archives/C0CCZRPMEES/p1796062838697569).
+2. **DONE 2026-12-01:** Invite attendees who list a GitHub profile to luthien-contributors (Owner: Scott). Scott: "a link to your GitHub profile is really helpful because then I will be able to invite you" (00:05:55). Invites sent to Carly, Jeremias, Renata, Jackson and Ivan; every other attendee already had write access or a pending invite.
+3. **DONE 2026-12-01:** Set up a meeting with Jackson on simulating a human working with or without AI on evidence in a GitHub repo, the project 2 80/20 (Owner: Scott). Scott: "I will write myself a note that to set up a meeting on this" (00:38:31). On the discussion topics for the Dec 2 Luthien/Minerval meeting.
+4. Set up the offline chat with Carly about project 5 (Owner: Allister; ETA: TBD). Allister: "I can chat more if you want to offline"; Carly: "Yeah, that'd be great" (00:27:06).
+5. Record a 10 to 15 minute video walkthrough of the multi-agent setup, anonymized and generalized, and share it with contributors (Owner: Paul; ETA: TBD). Paul: "I can certainly do that" (00:16:39). Paul expects more time in the second half of December.
