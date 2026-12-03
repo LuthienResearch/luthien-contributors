@@ -54,6 +54,10 @@ flowchart TB
 
 Nothing moves between the two teams' private spaces, or outward to a less private level, without Scott's approval.
 
+## Research
+
+- [Redwood Research’s Gemini 4 critique and our response](research/redwood-research/)
+
 ## How it's built
 
 - **Agent loop:** [Claude Agent SDK](https://pypi.org/project/claude-agent-sdk/) (Python), on a normal Anthropic API key.
